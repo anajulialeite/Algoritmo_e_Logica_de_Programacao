@@ -1,0 +1,208 @@
+Crie um algoritmo que receba uma matriz 5x5 de valores numericos (real). Realize as seguintes operações:
+1- Soma dos valores da matriz
+2- Quantidade de números pares e ímpares
+3- Soma da diagonal principal
+
+algoritmo "Matriz"
+var
+   Nota: vetor [1..5,1..5] de real
+   L, C, Soma, Par, Impar, SomaDi: real
+inicio
+      para L <- 1 ate 5 faca
+           para C <- 1 ate 5 faca
+                escreval ("Informe o valor", L,C)
+                leia (Nota[L,C])
+           fimpara
+      fimpara
+      para L <- 1 ate 5 faca
+           para C <- 1 ate 5 faca
+                Soma <- Soma + Nota[L,C]
+           fimpara
+      fimpara
+      para L <- 1 ate 5 faca
+           para C <- 1 ate 5 faca
+                se nota[L,C] % 2 = 0 entao
+                   par <- par + 1
+                fimse
+           fimpara
+      fimpara
+      para L <- 1 ate 5 faca
+           para C <- 1 ate 5 faca
+                se L = C entao
+                   SomaDi <- SomaDi + Nota[L,C])
+                fimse
+           fimpara
+      fimpara
+fimalgoritmo
+
+Qual é a posição (Linha e Coluna) do maior valor e mostrar também o valor maior.
+
+algoritmo "Matriz"
+var
+   numero: vetor [1..5,1..5] de real
+   L, C, maior, LL, CC: real
+inicio
+      para L <- 1 ate 5 faca
+           para C <- 1 ate 5 faca
+                escreval ("Informe o numero", L,C)
+                leia (numero[L,C])
+                Se numero[L,C] > maior entao
+                   maior <- numero[L,C]
+                   LL <- L
+                   CC <- C
+                fimse
+           fimpara
+      fimpara
+      escreval ("O numero está em ", LL, CC, "O valor é: ")
+fimalgoritmo
+
+Criar um algoritmo que use um procedimento para receber os valores de uma matriz 5x5.
+Algoritmo "Matriz5x5"
+Procedimento Matriz ( )
+Inicio
+         Para L <- 1 ate 5 faca
+		Para C <- 1 ate 5 faca
+		Leia (M [L, C])
+		FimPara
+	FimPara
+Fimalgoritmo
+Var
+	L, C: Inteiro
+	M: Vetor [1..5, 1..5] de Real
+Inicio
+Matriz ( )
+Fimalgoritmo
+
+Crie uma função que retorne a soma dos valores da matriz. 
+
+Algoritmo "Soma"
+Var
+	tot: real
+	Matriz: Vetor [1..5], [1..5] de real
+	L, C: inteiro
+Inicio
+	Para L <- 1 ate 5 faca
+	      Para C <- 1 ate 5 faca
+		     Escreval ("Informe o valor")
+		     Leia (Matriz [L, C])
+	     Fimpara		
+	Fimpara
+	tot <- Somar
+Fimalgoritmo
+Função Somar: Real
+Var
+     Soma: real
+     O, V: Inteiro
+Inicio
+	Soma <- 0
+	Para O <- 1 ate 5 faca
+		Para V <- 1 ate 5 faca
+			Soma <- Soma + Matriz [O, V]
+		Fimpara
+	Fimpara
+	retorne Soma
+Fimfunção
+	
+Fazer um algoritmo de MENU com Procedimento e Função.
+
+Algoritmo "Menu"
+procedimento infornome ( )
+Inicio
+   Escreval ("Escreva seu nome: ")
+   Leia (nome)
+Fimprocedimento
+
+Funcao soma(x, y: real):real
+Var
+   tot: real
+Inicio
+   tot <- y + x
+   retorne tot
+   fimfunção
+
+Procedimento receber ( )
+Inicio
+   Escreval ("Informe o primeiro numero: ")
+   Leia (N1)
+   Escreval ("Informe o segundo numero: ")
+   Leia (N2)
+Fimprocedimento
+
+Funcao menu ( ): Inteiro
+Var
+   opcao, corrigi: inteiro
+Inicio
+   Escreval ("Começar")
+   Escreval ("Programa Menu")
+   Escreval ("1- Soma")
+   Escreval ("2- Subtração")
+   Escreval ("3- Encerrar")
+   Leia (opcao)
+   corrigi <- Corrigir (opcao)
+   Retorne corrigi
+   Fimfuncao
+
+   Funcao corrigi(x: inteiro):inteiro
+Inicio
+   Enquanto (x<1) ou (x>3) faca
+      Escreval ("Valor incorreto, Digite de novo!")
+      Leia (x)
+   Fimenquanto
+   Retorne x
+   Fimfunção
+
+   Funcao subtracao(x, y: real):real
+Var
+   tot <- real
+Inicio
+   tot <- y - x
+   Retorne tot
+   Fimfuncao
+
+Var
+   nome: caractere
+   tot, N1, N2: real
+   op: inteiro
+Inicio
+   infornome ( )
+   Repita
+      op <- menu ( )
+      Escolha opcao
+      Caso 1
+         receber ( )
+         tot <- soma (N1, N2)
+         Escreval ("O resultado é: ", tot)
+      Caso 2
+         receber ( )
+         tot <- subtracao (N1, N2)
+         Escreval ("O resultado é: ", tot)
+      Fimescolha
+   ATE (opcao = 3)
+Fimalgoritmo
+
+Exercício do Slide 6:
+2- Faça um algoritmo que receba as quatros notas (3 VAs e 1 OAT), calcule a soma das notas.
+ALGORITMO "NOTA"
+VAR
+   AV1, AV2, AV3, OAT, S: REAL
+
+PROCEDIMENTO CalcularSomaNotas(av1, av2, av3, oat: REAL)
+VAR
+   soma: REAL
+INICIO
+   soma <- av1 + av2 + av3 + oat
+   ESCREVAL("A soma das notas é: ", soma)
+FIMPROCEDIMENTO
+
+INICIO
+   ESCREVAL("Digite o valor da AV1:")
+   LEIA(AV1)
+   ESCREVAL("Digite o valor da AV2:")
+   LEIA(AV2)
+   ESCREVAL("Digite o valor da AV3:")
+   LEIA(AV3)
+   ESCREVAL("Digite o valor da OAT:")
+   LEIA(OAT)
+   CalcularSomaNotas(AV1, AV2, AV3, OAT)
+Fimalgoritmo
+

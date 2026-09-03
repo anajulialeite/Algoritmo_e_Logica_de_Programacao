@@ -1,0 +1,79 @@
+Algoritmo "SEM NUMEROS IGUAIS"
+// Disciplina  :  [Algoritmos e Lógica de Programação]
+// Professor   : Andre Matos
+// Descrição   : Aqui você descreve o que o programa faz! (função)
+// Autor(a)    : Nome do(a) aluno(a)
+// Data atual  : 19/04/2022
+Var
+// Seção de Declarações das variáveis
+numero: vetor [1..5] de real
+i,j:inteiro
+auxiliar: real
+
+
+Inicio
+// Seção de Comandos, procedimento, funções, operadores, etc...
+   PARA i:= 1 ATE 5 FACA
+        ESCREVAL("Informe o valor da posição ",i,":")
+        LEIA (numero[i])
+        SE (i<>1) ENTAO
+          j:=1
+          ENQUANTO (j<i) FACA
+            SE (numero[i]= numero[j]) ENTAO
+               ESCREVAL("VALOR JA FOI DIGITADO, CORRIJA.")
+               LEIA (numero[i])
+               j:=1
+            SENAO
+               j:=j+1
+            FIMSE
+          FIMENQUANTO
+        FIMSE
+   FIMPARA
+   
+   PARA i:= 1 ATE 5 FACA
+        SE (i<>1) ENTAO
+          j:=1
+          ENQUANTO (j<i) FACA
+             SE (numero[i]>numero[j]) ENTAO
+                auxiliar:=numero[j]
+                numero[j]:=numero[i]
+                numero[i]:=auxiliar
+                j:=1
+             SENAO
+                j:=j+1
+             FIMSE
+          FIMENQUANTO
+        FIMSE
+   FIMPARA
+
+   ESCREVAL("VETOR EM ORDEM DESCRESCENTE")
+   ESCREVAL("")
+   PARA i:= 1 ATE 5 FACA
+        ESCREVA(numero[i])
+   FIMPARA
+   
+   PARA i:= 1 ATE 5 FACA
+        SE (i<>1) ENTAO
+          j:=1
+          ENQUANTO (j<i) FACA
+             SE (numero[i]<numero[j]) ENTAO
+                auxiliar:=numero[j]
+                numero[j]:=numero[i]
+                numero[i]:=auxiliar
+                j:=1
+             SENAO
+                j:=j+1
+             FIMSE
+          FIMENQUANTO
+        FIMSE
+   FIMPARA
+   ESCREVAL("")
+   ESCREVAL("")
+   ESCREVAL("VETOR EM ORDEM CRESCENTE")
+   ESCREVAL("")
+   PARA i:= 1 ATE 5 FACA
+        ESCREVA(numero[i])
+   FIMPARA
+   ESCREVAL("")
+
+Fimalgoritmo

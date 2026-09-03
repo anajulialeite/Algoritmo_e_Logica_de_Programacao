@@ -1,0 +1,253 @@
+Exercícios feitos em sala:
+
+Declarar um vetor:
+algoritmo "vetor"
+var
+   i: inteiro
+   N: vetor [1..5] de inteiro
+inicio
+      para i <- 1 ate 5 faca
+           escreval ("Informe o valor na posição",i)
+           leia (N[i])
+      fimpara
+      para i <- 1 ate 5 faca
+           escreval ("informe o valor na posição", N[i])
+      fimpara
+fimalgoritmo
+
+A soma de um vetor:
+algoritmo "Soma"
+Var
+   i: inteiro
+   S: real
+   N: vetor [1..5] de inteiro
+inicio
+      para i <- 1 ate 5 faca
+           escreval ("Informe o valor na posição", i)
+           leia (N[i])
+           S <- S + N[i]
+      fimpara
+      escreval ("Informe o resultado da soma", s)
+fimalgoritmo
+
+Vetor de par ou Impar:
+Algoritmo "ParOuImplar"
+var
+   val: vetor [1..5] de inteiro
+   i, totpar: inteiro
+inicio
+      torpar <- 0
+      para i <- 1 ate 5 faca
+           escreval ("Informe o valor", i, "o valor: ")
+           leia (val[i])
+           se (val[i] % 2 = 0) entao
+              totpat <- totpar + 1
+           fimse
+      fimpara
+      escreval ("O total de pares foi ", par)
+      para 1 <- 1 ate 5 faca
+           se (val[i] % 2 = 0) entao
+              escreval ("Informe o valor de par na posição", i)
+           fimse
+      fimpara
+fimalgoritmo
+
+Vetor de números que não podem se repetir: 
+Algoritmo "NumeroNaoRepete"
+Var
+   n: vetor [1..5] de inteiro
+   i, j, num: inteiro
+   rep: logico
+Inicio
+      para i <- 1 ate 5 faca
+    rep <- verdadeiro
+    enquanto rep faca
+        leia(num)
+        rep <- falso
+        para j <- 1 ate 5 faca
+            se (n[j] = num) entao
+                escreval("numero invalido")
+                rep <- verdadeiro
+            fimse
+        fimpara
+    fimenquanto
+    n[i] <- num
+      fimpara
+fimalgoritmo
+
+Vetor de informar o número maior e o menor:
+Algoritmo "MaiorMenor"
+Var
+   n: vetor [1..5] de inteiro
+   i, maior, menor: inteiro
+Inicio
+      para i <- 1 ate 5 faca
+           escreval ("Informe o valor na posição ", i)
+           leia (n[i])
+           se i = 1 entao
+              maior <- n[i]
+              menor <- n[i]
+           senao
+                se n[i] > maior entao
+                  maior <- n[i]
+                fimse
+                se n[i] < menor entao
+                  menor <- n[i]
+                fimse
+           fimse
+      fimpara
+escreval ("Informe o numero maior: ", maior)
+escreval ("Informe o numero menor: ", menor)
+Fimalgoritmo
+
+Colocar os vetores em ordem:
+algoritmo "OrdenarVetor"
+var
+   vet: vetor [1..5] de iteiro
+   i, j, aux: inteiro
+inicio
+      para i <- 1 ate 5 faca
+           escreval ("Informe um valor: ")
+           leia (vet[i])
+      fimpara
+      para i <- 1 ate 4 faca
+           para j <- 1 ate 5 faca
+                se (vet[i] > vet [j]) entao
+                aux <- vet[i]
+                vet[i] <- vet[j]
+                vet[j] <- aux
+                fimse
+           fimpara
+      fimpara
+      para i <- 1 ate 4 faca
+           escreval ("{", vet[i], "}")
+      fimpara
+fimalgoritmo
+
+Algoritmo "vetor"
+var
+   S, media: real
+   num: vetor [1..10] de real
+   i: inteiro
+inicio
+      para 1 <- 1 ate 10 faca
+           escreval ("Informe o valor: ")
+           leia (num[i])
+           S <- S + num[i]
+      fimpara
+      media <- (S/10)
+      escreval ("Sua média é: ", media)
+      para i <- 1 ate 10 faca
+           se [i] = 7
+           num[i] <- 15
+      fimpara
+      para i <- 10 ate 1 passo -1 faca
+           escreval ("Os valores invertidos são ", num[i])
+      fimpara
+fimalgoritmo
+
+Repetir números dos vetores:
+Algoritmo "VetorRepetido"
+Var
+   NA: vetor [1..5] de inteiro
+   NB: vetor [1..10] de inteiro
+   NC: vetor [1..10] de inteiro
+   i, j, k, count: inteiro
+Inicio
+   para i de 1 ate 5 faca
+      escreval("Informe o valor A")
+      leia(NA[i])
+   fimpara
+
+   k := 1
+
+   para j de 1 ate 10 faca
+      escreval("Informe o valor B")
+      leia(NB[j])
+      count := 0
+      para i de 1 ate 5 faca
+         se (NB[j] = NA[i]) entao
+            count := count + 1
+         fimse
+      fimpara
+      se (count > 0) entao
+         NC[k] := NB[j]
+         k := k + 1
+      fimse
+   fimpara
+
+   se (k > 1) entao
+      escreval("Os números do vetor C são:")
+      para i de 1 ate k-1 faca
+         escreval(NC[i])
+      fimpara
+   fimse
+fimalgoritmo
+
+Exercícios do Slide:
+
+Menu de vetor:
+algoritmo "Menu para Vetor"
+var
+   opcao: inteiro
+   not: vetor[1..5] de inteiro
+   i: inteiro
+   soma: inteiro
+   maior: inteiro
+   menor: inteiro
+   media: real
+
+inicio
+   repita
+      escreval("Menu:")
+      escreval("1- Preencher o vetor")
+      escreval("2- Realizar soma do número do vetor")
+      escreval("3- Mostrar o maior valor")
+      escreval("4- Calcular a média dos números")
+      escreval("5- Mostrar o menor valor")
+      escreval("6- Encerrar o código")
+      escreva("Digite uma opção: ")
+      leia(opcao)
+      escolha opcao
+         caso 1
+            para i de 1 ate 5 faca
+               escreva("Digite o valor para a posicao ", i, ": ")
+               leia(not[i])
+            fimpara
+            escreva("Vetor: ")
+            para i de 1 ate 5 faca
+               escreva(not[i], " ")
+            fimpara
+            escreval("")
+         caso 2
+            soma <- 0
+            para i de 1 ate 5 faca
+               soma <- soma + not[i]
+            fimpara
+            escreval("Soma: ", soma)
+         caso 3
+            maior <- not[1]
+            para i de 1 ate 5 faca
+               se not[i] > maior entao
+                  maior <- not[i]
+               fimse
+            fimpara
+            escreval("Maior valor: ", maior)
+         caso 4
+            soma <- 0
+            para i de 1 ate 5 faca
+               soma <- soma + not[i]
+            fimpara
+            media <- soma / 5
+            escreval("Média: ", media)
+         caso 5
+            menor <- not[1]
+            para i de 1 ate 5 faca
+               se not[i] < menor entao
+                  menor <- not[i]
+               fimse
+            fimpara
+            escreval("Menor valor: ", menor)
+      fimescolha
+   ate opcao = 6
+fimalgoritmo
